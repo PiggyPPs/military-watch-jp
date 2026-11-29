@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-29T09:15:35.194256+00:00",
+  "timestamp": "2026-11-29T18:08:13.150130+00:00",
   "bases": {
     "kadena": {
       "count": 0,
@@ -13,15 +13,15 @@
       "count": 1,
       "aircraft": [
         {
-          "icao24": "851914",
-          "callsign": "JAL669",
-          "country": "Japan",
-          "lon": 132.3433,
-          "lat": 34.1398,
-          "alt": 4533.9,
+          "icao24": "780c74",
+          "callsign": "CSN330",
+          "country": "China",
+          "lon": 132.2019,
+          "lat": 34.2546,
+          "alt": 9144,
           "on_ground": false,
-          "speed": 171.72,
-          "category": "civilian"
+          "speed": 214.89,
+          "category": "other"
         }
       ]
     },
@@ -34,20 +34,8 @@
       "aircraft": []
     },
     "atsugi": {
-      "count": 1,
-      "aircraft": [
-        {
-          "icao24": "861b06",
-          "callsign": "JAL387",
-          "country": "Japan",
-          "lon": 139.4778,
-          "lat": 35.5045,
-          "alt": 6979.92,
-          "on_ground": false,
-          "speed": 175.67,
-          "category": "civilian"
-        }
-      ]
+      "count": 0,
+      "aircraft": []
     }
   }
 }
