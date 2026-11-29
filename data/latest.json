@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-28T19:48:48.688173+00:00",
+  "timestamp": "2026-11-29T01:07:44.805980+00:00",
   "bases": {
     "kadena": {
       "count": 0,
@@ -22,8 +22,20 @@
       "aircraft": []
     },
     "atsugi": {
-      "count": 0,
-      "aircraft": []
+      "count": 1,
+      "aircraft": [
+        {
+          "icao24": "8881ac",
+          "callsign": "VJC933",
+          "country": "Viet Nam",
+          "lon": 139.5471,
+          "lat": 35.5165,
+          "alt": 7117.08,
+          "on_ground": false,
+          "speed": 185.56,
+          "category": "other"
+        }
+      ]
     }
   }
 }
