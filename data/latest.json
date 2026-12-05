@@ -1,41 +1,17 @@
 {
-  "timestamp": "2026-12-05T08:17:01.141976+00:00",
+  "timestamp": "2026-12-05T17:25:44.318831+00:00",
   "bases": {
     "kadena": {
       "count": 0,
       "aircraft": []
     },
     "yokota": {
-      "count": 1,
-      "aircraft": [
-        {
-          "icao24": "86d66d",
-          "callsign": "APJ365",
-          "country": "Japan",
-          "lon": 139.2258,
-          "lat": 35.7402,
-          "alt": 9730.74,
-          "on_ground": false,
-          "speed": 195.32,
-          "category": "civilian"
-        }
-      ]
+      "count": 0,
+      "aircraft": []
     },
     "iwakuni": {
-      "count": 1,
-      "aircraft": [
-        {
-          "icao24": "71c257",
-          "callsign": "ABL703",
-          "country": "Republic of Korea",
-          "lon": 132.358,
-          "lat": 34.0054,
-          "alt": 1409.7,
-          "on_ground": false,
-          "speed": 122.4,
-          "category": "other"
-        }
-      ]
+      "count": 0,
+      "aircraft": []
     },
     "misawa": {
       "count": 0,
@@ -46,20 +22,8 @@
       "aircraft": []
     },
     "atsugi": {
-      "count": 1,
-      "aircraft": [
-        {
-          "icao24": "850e14",
-          "callsign": "JAL89",
-          "country": "Japan",
-          "lon": 139.4572,
-          "lat": 35.4902,
-          "alt": 4724.4,
-          "on_ground": false,
-          "speed": 175,
-          "category": "civilian"
-        }
-      ]
+      "count": 0,
+      "aircraft": []
     }
   }
 }
