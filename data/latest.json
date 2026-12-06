@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-05T23:25:18.492864+00:00",
+  "timestamp": "2026-12-06T04:13:34.149551+00:00",
   "bases": {
     "kadena": {
       "count": 0,
@@ -22,20 +22,8 @@
       "aircraft": []
     },
     "atsugi": {
-      "count": 1,
-      "aircraft": [
-        {
-          "icao24": "8511ec",
-          "callsign": "JAL373C",
-          "country": "Japan",
-          "lon": 139.3002,
-          "lat": 35.4929,
-          "alt": 5775.96,
-          "on_ground": false,
-          "speed": 182.3,
-          "category": "civilian"
-        }
-      ]
+      "count": 0,
+      "aircraft": []
     }
   }
 }
