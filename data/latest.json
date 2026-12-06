@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-06T13:51:33.761418+00:00",
+  "timestamp": "2026-12-06T21:43:01.724995+00:00",
   "bases": {
     "kadena": {
       "count": 0,
@@ -25,15 +25,15 @@
       "count": 1,
       "aircraft": [
         {
-          "icao24": "861b47",
-          "callsign": "ANA8517",
+          "icao24": "86cea3",
+          "callsign": "SNJ91",
           "country": "Japan",
-          "lon": 139.4945,
-          "lat": 35.4982,
-          "alt": 8953.5,
+          "lon": 139.3325,
+          "lat": 35.4921,
+          "alt": 5775.96,
           "on_ground": false,
-          "speed": 194.7,
-          "category": "civilian"
+          "speed": 179.22,
+          "category": "other"
         }
       ]
     }
