@@ -1,25 +1,13 @@
 {
-  "timestamp": "2026-12-07T03:11:40.107662+00:00",
+  "timestamp": "2026-12-07T14:03:09.047861+00:00",
   "bases": {
     "kadena": {
       "count": 0,
       "aircraft": []
     },
     "yokota": {
-      "count": 1,
-      "aircraft": [
-        {
-          "icao24": "86796c",
-          "callsign": "ANA1087",
-          "country": "Japan",
-          "lon": 139.3925,
-          "lat": 35.7435,
-          "alt": 6515.1,
-          "on_ground": false,
-          "speed": 185.51,
-          "category": "civilian"
-        }
-      ]
+      "count": 0,
+      "aircraft": []
     },
     "iwakuni": {
       "count": 0,
@@ -34,42 +22,8 @@
       "aircraft": []
     },
     "atsugi": {
-      "count": 3,
-      "aircraft": [
-        {
-          "icao24": "ae683a",
-          "callsign": "",
-          "country": "United States",
-          "lon": 139.3991,
-          "lat": 35.5238,
-          "alt": 891.54,
-          "on_ground": false,
-          "speed": 93.04,
-          "category": "other"
-        },
-        {
-          "icao24": "899057",
-          "callsign": "TTW281",
-          "country": "Taiwan",
-          "lon": 139.4981,
-          "lat": 35.3249,
-          "alt": 8884.92,
-          "on_ground": false,
-          "speed": 188.87,
-          "category": "other"
-        },
-        {
-          "icao24": "ae06e0",
-          "callsign": "BLCAT62",
-          "country": "United States",
-          "lon": 139.4504,
-          "lat": 35.4369,
-          "alt": 68.58,
-          "on_ground": false,
-          "speed": 54.02,
-          "category": "other"
-        }
-      ]
+      "count": 0,
+      "aircraft": []
     }
   }
 }
