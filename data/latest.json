@@ -1,25 +1,13 @@
 {
-  "timestamp": "2026-12-19T07:39:23.715356+00:00",
+  "timestamp": "2026-12-19T13:57:59.806621+00:00",
   "bases": {
     "kadena": {
       "count": 0,
       "aircraft": []
     },
     "yokota": {
-      "count": 1,
-      "aircraft": [
-        {
-          "icao24": "862226",
-          "callsign": "ANA865",
-          "country": "Japan",
-          "lon": 139.3699,
-          "lat": 35.8302,
-          "alt": 7185.66,
-          "on_ground": false,
-          "speed": 151.26,
-          "category": "civilian"
-        }
-      ]
+      "count": 0,
+      "aircraft": []
     },
     "iwakuni": {
       "count": 0,
@@ -34,8 +22,20 @@
       "aircraft": []
     },
     "atsugi": {
-      "count": 0,
-      "aircraft": []
+      "count": 1,
+      "aircraft": [
+        {
+          "icao24": "84b4d9",
+          "callsign": "APJ627",
+          "country": "Japan",
+          "lon": 139.4259,
+          "lat": 35.3227,
+          "alt": 9822.18,
+          "on_ground": false,
+          "speed": 153.55,
+          "category": "civilian"
+        }
+      ]
     }
   }
 }
