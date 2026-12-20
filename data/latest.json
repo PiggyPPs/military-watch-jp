@@ -1,13 +1,25 @@
 {
-  "timestamp": "2026-12-20T17:11:43.412309+00:00",
+  "timestamp": "2026-12-20T20:39:20.477507+00:00",
   "bases": {
     "kadena": {
       "count": 0,
       "aircraft": []
     },
     "yokota": {
-      "count": 0,
-      "aircraft": []
+      "count": 1,
+      "aircraft": [
+        {
+          "icao24": "ae117c",
+          "callsign": "RCH230",
+          "country": "United States",
+          "lon": 139.3455,
+          "lat": 35.7496,
+          "alt": null,
+          "on_ground": true,
+          "speed": 0,
+          "category": "other"
+        }
+      ]
     },
     "iwakuni": {
       "count": 0,
@@ -22,20 +34,8 @@
       "aircraft": []
     },
     "atsugi": {
-      "count": 1,
-      "aircraft": [
-        {
-          "icao24": "71c286",
-          "callsign": "KAL756",
-          "country": "Republic of Korea",
-          "lon": 139.5583,
-          "lat": 35.324,
-          "alt": 7216.14,
-          "on_ground": false,
-          "speed": 120.31,
-          "category": "other"
-        }
-      ]
+      "count": 0,
+      "aircraft": []
     }
   }
 }
