@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-20T11:58:39.793415+00:00",
+  "timestamp": "2026-12-20T17:11:43.412309+00:00",
   "bases": {
     "kadena": {
       "count": 0,
@@ -25,14 +25,14 @@
       "count": 1,
       "aircraft": [
         {
-          "icao24": "7801dc",
-          "callsign": "CPA505",
-          "country": "China",
-          "lon": 139.5403,
-          "lat": 35.3187,
-          "alt": 9334.5,
+          "icao24": "71c286",
+          "callsign": "KAL756",
+          "country": "Republic of Korea",
+          "lon": 139.5583,
+          "lat": 35.324,
+          "alt": 7216.14,
           "on_ground": false,
-          "speed": 172.43,
+          "speed": 120.31,
           "category": "other"
         }
       ]
