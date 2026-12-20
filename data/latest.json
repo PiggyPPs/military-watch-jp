@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-20T05:59:37.992165+00:00",
+  "timestamp": "2026-12-20T11:58:39.793415+00:00",
   "bases": {
     "kadena": {
       "count": 0,
@@ -14,49 +14,26 @@
       "aircraft": []
     },
     "misawa": {
-      "count": 1,
-      "aircraft": [
-        {
-          "icao24": "840e10",
-          "callsign": "JAL512",
-          "country": "Japan",
-          "lon": 141.4389,
-          "lat": 40.669,
-          "alt": 12192,
-          "on_ground": false,
-          "speed": 184.34,
-          "category": "civilian"
-        }
-      ]
+      "count": 0,
+      "aircraft": []
     },
     "futenma": {
       "count": 0,
       "aircraft": []
     },
     "atsugi": {
-      "count": 2,
+      "count": 1,
       "aircraft": [
         {
-          "icao24": "86cf91",
-          "callsign": "SNJ95",
-          "country": "Japan",
-          "lon": 139.5518,
-          "lat": 35.4674,
-          "alt": 4488.18,
+          "icao24": "7801dc",
+          "callsign": "CPA505",
+          "country": "China",
+          "lon": 139.5403,
+          "lat": 35.3187,
+          "alt": 9334.5,
           "on_ground": false,
-          "speed": 174.66,
+          "speed": 172.43,
           "category": "other"
-        },
-        {
-          "icao24": "86d629",
-          "callsign": "APJ308",
-          "country": "Japan",
-          "lon": 139.4112,
-          "lat": 35.4223,
-          "alt": 7924.8,
-          "on_ground": false,
-          "speed": 147.56,
-          "category": "civilian"
         }
       ]
     }
