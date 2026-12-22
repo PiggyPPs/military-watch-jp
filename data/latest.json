@@ -1,39 +1,107 @@
 {
-  "timestamp": "2026-12-21T22:57:28.649522+00:00",
+  "timestamp": "2026-12-22T03:48:50.272226+00:00",
   "bases": {
     "kadena": {
       "count": 0,
       "aircraft": []
     },
     "yokota": {
-      "count": 0,
-      "aircraft": []
+      "count": 3,
+      "aircraft": [
+        {
+          "icao24": "84d28e",
+          "callsign": "SFJ47",
+          "country": "Japan",
+          "lon": 139.2455,
+          "lat": 35.6319,
+          "alt": 7322.82,
+          "on_ground": false,
+          "speed": 185.49,
+          "category": "civilian"
+        },
+        {
+          "icao24": "a444d6",
+          "callsign": "N374YJ",
+          "country": "United States",
+          "lon": 139.3318,
+          "lat": 35.6922,
+          "alt": 601.98,
+          "on_ground": false,
+          "speed": 48.53,
+          "category": "other"
+        },
+        {
+          "icao24": "ae5961",
+          "callsign": "145807",
+          "country": "United States",
+          "lon": 139.3231,
+          "lat": 35.8202,
+          "alt": 480.06,
+          "on_ground": false,
+          "speed": 76.21,
+          "category": "other"
+        }
+      ]
     },
     "iwakuni": {
       "count": 0,
       "aircraft": []
     },
     "misawa": {
-      "count": 0,
-      "aircraft": []
+      "count": 1,
+      "aircraft": [
+        {
+          "icao24": "86d5e5",
+          "callsign": "APJ576",
+          "country": "Japan",
+          "lon": 141.3638,
+          "lat": 40.8229,
+          "alt": 10972.8,
+          "on_ground": false,
+          "speed": 216.19,
+          "category": "civilian"
+        }
+      ]
     },
     "futenma": {
       "count": 0,
       "aircraft": []
     },
     "atsugi": {
-      "count": 1,
+      "count": 3,
       "aircraft": [
         {
-          "icao24": "846dc8",
-          "callsign": "JJP611",
-          "country": "Japan",
-          "lon": 139.301,
-          "lat": 35.3376,
-          "alt": 9753.6,
+          "icao24": "ae688e",
+          "callsign": "",
+          "country": "United States",
+          "lon": 139.4505,
+          "lat": 35.433,
+          "alt": 0,
           "on_ground": false,
-          "speed": 180.35,
-          "category": "civilian"
+          "speed": 77.18,
+          "category": "other"
+        },
+        {
+          "icao24": "ae4f65",
+          "callsign": "SABR700",
+          "country": "United States",
+          "lon": 139.4364,
+          "lat": 35.4369,
+          "alt": 152.4,
+          "on_ground": false,
+          "speed": 44.66,
+          "category": "other"
+        },
+        {
+          "icao24": "851d2c",
+          "callsign": "",
+          "country": "Japan",
+          "lon": 139.5293,
+          "lat": 35.5635,
+          "alt": 1508.76,
+          "on_ground": false,
+          "speed": 81.18,
+          "category": "other"
         }
       ]
     }
