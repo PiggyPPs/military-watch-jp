@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-25T02:57:04.157937+00:00",
+  "timestamp": "2026-12-25T10:11:54.434398+00:00",
   "bases": {
     "kadena": {
       "count": 0,
@@ -22,8 +22,20 @@
       "aircraft": []
     },
     "atsugi": {
-      "count": 0,
-      "aircraft": []
+      "count": 1,
+      "aircraft": [
+        {
+          "icao24": "86cf09",
+          "callsign": "SNJ19",
+          "country": "Japan",
+          "lon": 139.3654,
+          "lat": 35.4989,
+          "alt": 6644.64,
+          "on_ground": false,
+          "speed": 151.25,
+          "category": "other"
+        }
+      ]
     }
   }
 }
