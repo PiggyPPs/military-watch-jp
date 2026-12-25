@@ -1,25 +1,13 @@
 {
-  "timestamp": "2026-12-24T22:38:55.050202+00:00",
+  "timestamp": "2026-12-25T02:57:04.157937+00:00",
   "bases": {
     "kadena": {
       "count": 0,
       "aircraft": []
     },
     "yokota": {
-      "count": 1,
-      "aircraft": [
-        {
-          "icao24": "841c60",
-          "callsign": "JAL305",
-          "country": "Japan",
-          "lon": 139.4876,
-          "lat": 35.7317,
-          "alt": 5219.7,
-          "on_ground": false,
-          "speed": 168.93,
-          "category": "civilian"
-        }
-      ]
+      "count": 0,
+      "aircraft": []
     },
     "iwakuni": {
       "count": 0,
