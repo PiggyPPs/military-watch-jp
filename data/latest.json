@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-26T09:37:53.609632+00:00",
+  "timestamp": "2026-12-26T16:08:53.512540+00:00",
   "bases": {
     "kadena": {
       "count": 0,
@@ -10,20 +10,8 @@
       "aircraft": []
     },
     "iwakuni": {
-      "count": 1,
-      "aircraft": [
-        {
-          "icao24": "8991bb",
-          "callsign": "TTW261",
-          "country": "Taiwan",
-          "lon": 132.2938,
-          "lat": 34.2626,
-          "alt": 9159.24,
-          "on_ground": false,
-          "speed": 178.48,
-          "category": "other"
-        }
-      ]
+      "count": 0,
+      "aircraft": []
     },
     "misawa": {
       "count": 0,
@@ -34,20 +22,8 @@
       "aircraft": []
     },
     "atsugi": {
-      "count": 1,
-      "aircraft": [
-        {
-          "icao24": "845daa",
-          "callsign": "ANA537",
-          "country": "Japan",
-          "lon": 139.4411,
-          "lat": 35.4443,
-          "alt": 6469.38,
-          "on_ground": false,
-          "speed": 133.44,
-          "category": "civilian"
-        }
-      ]
+      "count": 0,
+      "aircraft": []
     }
   }
 }
