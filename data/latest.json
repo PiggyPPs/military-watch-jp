@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-27T17:58:34.878156+00:00",
+  "timestamp": "2026-12-27T22:05:43.755630+00:00",
   "bases": {
     "kadena": {
       "count": 0,
@@ -22,8 +22,20 @@
       "aircraft": []
     },
     "atsugi": {
-      "count": 0,
-      "aircraft": []
+      "count": 1,
+      "aircraft": [
+        {
+          "icao24": "8468aa",
+          "callsign": "ANA411",
+          "country": "Japan",
+          "lon": 139.5981,
+          "lat": 35.4723,
+          "alt": 3870.96,
+          "on_ground": false,
+          "speed": 163.51,
+          "category": "civilian"
+        }
+      ]
     }
   }
 }
