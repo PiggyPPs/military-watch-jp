@@ -1,13 +1,25 @@
 {
-  "timestamp": "2027-01-01T18:00:44.483057+00:00",
+  "timestamp": "2027-01-01T23:58:58.244278+00:00",
   "bases": {
     "kadena": {
       "count": 0,
       "aircraft": []
     },
     "yokota": {
-      "count": 0,
-      "aircraft": []
+      "count": 1,
+      "aircraft": [
+        {
+          "icao24": "a444d6",
+          "callsign": "N374YJ",
+          "country": "United States",
+          "lon": 139.3146,
+          "lat": 35.748,
+          "alt": 510.54,
+          "on_ground": false,
+          "speed": 53.68,
+          "category": "other"
+        }
+      ]
     },
     "iwakuni": {
       "count": 0,
